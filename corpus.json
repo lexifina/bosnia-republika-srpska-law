@@ -1,0 +1,17 @@
+{
+ "corpus": "ba/republika-srpska/acts",
+ "path": "bosnia-and-herzegovina/republika-srpska/acts",
+ "acts": 710,
+ "future_branch": "buducnost",
+ "publisher": "Narodna skupština Republike Srpske (narodnaskupstinars.net)",
+ "name": "Republika Srpska",
+ "code": "BA-SRP",
+ "language": "sr",
+ "coverage": "710 acts, 710 dated versions from 2004-07-25 to 2026-08-29; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2004-07-25",
+ "record_to": "2026-11-10",
+ "checked_on": "2026-11-10",
+ "record_note": "Publisher: Narodna skupština Republike Srpske (narodnaskupstinars.net).",
+ "in_force_trailer": "In-force"
+}
